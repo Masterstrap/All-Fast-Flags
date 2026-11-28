@@ -16,3 +16,5 @@
 - Only enable specific Fast Flags that you understand and need.
 - Test changes incrementally in small batches to isolate stability issues.
 - Recommended launcher: [Masterstrap](https://github.com/Masterstrap/Masterstrap).
+
+- Always back up your current configuration before editing Fast Flags.
